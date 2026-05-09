@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>ICT Seatwork 2</title>
+    <style>
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffd6e7, #ffeef5);
+    color: #5c3b52;
+    text-align: center;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 42px;
+    color: #ff5c8a;
+    text-shadow: 2px 2px 0px #fff;
+}
+
+h2 {
+    margin-top: 40px;
+    color: #d94f7d;
+    font-size: 28px;
+}
+
+button {
+    font-family: inherit;
+    padding: 12px 24px;
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    background: #ff8fb1;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 143, 177, 0.4);
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: #ff5c8a;
+    transform: scale(1.05);
+}
+
+input {
+    font-family: inherit;
+    padding: 12px;
+    margin: 8px;
+    border: 2px solid #ffc2d6;
+    border-radius: 15px;
+    width: 240px;
+    background-color: white;
+    outline: none;
+    transition: 0.2s ease;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #ff8fb1;
+    box-shadow: 0 0 8px rgba(255, 143, 177, 0.5);
+}
+
+#output {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    display: inline-block;
+    text-align: left;
+    min-width: 320px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border: 2px solid #ffd1e1;
+}
+    </style>
+</head>
+<body>
+
+    <h1>Classmate Introductions</h1>
+    <button py-click="show_classmates">Show Classmates</button>
+    <div id="output"></div>
+
+    <h2>Add New Classmate</h2>
+    <input type="text" id="name" placeholder="Name"><br>
+    <input type="text" id="section" placeholder="Section"><br>
+    <input type="text" id="subject" placeholder="Favorite Subject"><br>
+
+    <button py-click="add_classmate">Add Classmate</button>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
